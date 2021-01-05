@@ -10,7 +10,7 @@ Click on **Create Role** and select **Another AWS account** as the type of trust
 then, specify the Account ID (i.e. the Account Number) of the AWS Account that contains the 
 Federated Role that will assume the Truster Role that you're creating.
 
-![table1](../images/CREATE_TRUST_RELATIONSHIP_BETWEEN_AN_AWS_FEDERATED_ROLE_CLOUD_USER_AND_AN_AWS_TRUSTER_ROLE.png)
+![table1](images/CREATE_TRUST_RELATIONSHIP_BETWEEN_AN_AWS_FEDERATED_ROLE_CLOUD_USER_AND_AN_AWS_TRUSTER_ROLE.png)
 
 The Trust Policy associated to the newly created AWS Truster Role should look as follows.
 
