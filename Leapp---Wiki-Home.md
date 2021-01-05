@@ -1,0 +1,15 @@
+![logo](https://github.com/Noovolari/leapp/blob/master/.github/images/README-1.png)
+
+Leapp is your everyday companion to access your cloud; designed to work with Cloud Providers APIs, CLIs, and SDKs. It's a software that securely stores your access information and generates temporary credential sets to access your cloud ecosystem from your local machine.
+
+## Quick Navigation
+
+| Readme      | Tutorials      | Security      | How it works      |
+| ----------- | -------------- | ------------- | ----------------- |
+| ![readme]() | ![tutorials]() | ![security]() | ![how it works]() |
+| [Readme](https://github.com/Noovolari/leapp) | [Tutorials]() | [Security]() | [How it works]() |
+| Return to main page | Check out our curated list of tutorials for each use case covered by Leapp | What it means security for Leapp | How does Leapp works behind the scenes |
+
+## Questions or need help?
+
+Feel free to contact us via our [Discord](https://discord.gg/wHh2kyK) channel or make a new [Issue](https://github.com/Noovolari/leapp/issues) via dedicated panel.
