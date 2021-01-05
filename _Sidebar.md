@@ -9,10 +9,19 @@
 ### Tutorials
   * [First Access](https://github.com/Noovolari/leapp/wiki/first-access)
   * [AWS Plain Access](https://github.com/Noovolari/leapp/wiki/aws-plain-access)
-  * [AWS Federated Access](https://github.com/Noovolari/leapp/wiki/aws-federated-access)
+  * AWS Federated Access
+    + [G Suite federation](https://github.com/Noovolari/leapp/wiki/gsuite-federation)
+    + [AWS Federation Setup](https://github.com/Noovolari/leapp/wiki/aws-federation-setup)
+    + [Enable role federated access](https://github.com/Noovolari/leapp/wiki/enable-role-federated-access)
+    + [Assign role to G Suite Principal](https://github.com/Noovolari/leapp/wiki/assign-role-to-g-suite-principal)
+    + [Create a Federated Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-federated-strategy-with-leapp)
   * [AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso)
-  * [AWS Truster Access](https://github.com/Noovolari/leapp/wiki/aws-truster-access)
-  * [Azure Access](https://github.com/Noovolari/leapp/wiki/azure-access)
+  * AWS Truster Access
+    + [Create trust relationship](https://github.com/Noovolari/leapp/wiki/create-trust-relationship)
+    + [Create a Truster Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-truster-strategy-with-leapp)
+  * Azure Access
+    + [Azure G Suite Federation](https://github.com/Noovolari/leapp/wiki/azure-gsuite-federation)
+    + [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
   * [Quick List](https://github.com/Noovolari/leapp/wiki/quick-list)
 
 ### Security
