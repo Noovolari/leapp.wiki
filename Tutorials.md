@@ -2,7 +2,7 @@
 
 #### First access tutorial
 
-- [First access to Leapp](../tutorials/FIRST_SETUP.md)
+- [First access to Leapp](https://github.com/Noovolari/leapp/wiki/first-access)
 
 Other tutorials are grouped by Access Strategy.
 
@@ -12,7 +12,7 @@ Other tutorials are grouped by Access Strategy.
 
 *Plain Access Schema*
 
-- [Create a Plain Strategy with Leapp](../tutorials/CREATE_PLAIN_ACCOUNT.md)
+- [Create a Plain Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/aws-plain-access)
 
 #### AWS Federated Access
 
@@ -21,11 +21,22 @@ Other tutorials are grouped by Access Strategy.
 *Federated Access Schema*
 
 - Federation between G Suite and AWS
-    - [G Suite Federation Setup](../tutorials/G_SUITE_FEDERATION_SETUP.md)
-    - [AWS Federation Setup](../tutorials/AWS_FEDERATION_SETUP.md)
-- [Enable role federated access](../tutorials/ENABLE_ROLE_FEDERATED_ACCESS.md)
-- [Assign role to G Suite Principal](../tutorials/ASSIGN_ROLE_TO_G_SUITE_PRINCIPAL.md)
-- [Create a Federated Strategy with Leapp](../tutorials/CREATE_FEDERATED_ACCOUNT.md)
+    - [G Suite Federation Setup](https://github.com/Noovolari/leapp/wiki/gsuite-federation)
+    - [AWS Federation Setup](https://github.com/Noovolari/leapp/wiki/aws-federation-setup)
+- [Enable role federated access](https://github.com/Noovolari/leapp/wiki/enable-role-federated-access)
+- [Assign role to G Suite Principal](https://github.com/Noovolari/leapp/wiki/assign-role-to-g-suite-principal)
+- [Create a Federated Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-federated-strategy-with-leapp)
+
+#### AWS SSO
+Leapp with [AWS Single Sign On](https://aws.amazon.com/single-sign-on/) offers a unique advantage: the ability to make AWS SSO compatible with virtually any 
+tool or library that uses AWS credentials. If you are refraining from using AWS ORGANIZATION and AWS SSO 
+because of incompatibilities with any of your daily tools or/and libraries, Leapp is the tool for you.
+
+![image](https://github.com/Noovolari/leapp/wiki/images/AWS_SSO_USE_CASE.png)
+
+*AWS SSO schema*
+
+- [AWS SSO Setup in Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso)
 
 #### AWS Truster Access
 
@@ -39,8 +50,8 @@ Other tutorials are grouped by Access Strategy.
 
 - Follow the **Federation between G Suite and AWS**, **Enable role federated access**, 
 and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Access** Strategy.
-- [Create Trust Relationship between Federated Role/Cloud User and Truster Role](../tutorials/CREATE_TRUST_RELATIONSHIP_BETWEEN_AN_AWS_FEDERATED_ROLE_CLOUD_USER_AND_AN_AWS_TRUSTER_ROLE.md)
-- [Create a Truster Strategy with Leapp](../tutorials/CREATE_TRUSTER_ACCOUNT.md)
+- [Create Trust Relationship between Federated Role/Cloud User and Truster Role](https://github.com/Noovolari/leapp/wiki/create-trust-relationship)
+- [Create a Truster Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-truster-strategy-with-leapp)
 
 #### Azure Access
 
@@ -49,5 +60,12 @@ and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Acc
 *Azure Access Schema*
 
 - Federation between G Suite and Azure
-    - [Azure G Suite Federation](../tutorials/FEDERATION_BETWEEN_AZURE_AND_GSUITE.md)
-- [Create an Azure Strategy with Leapp](../tutorials/CREATE_AZURE_ACCOUNT.md)
+    - [Azure G Suite Federation](https://github.com/Noovolari/leapp/wiki/azure-gsuite-federation)
+- [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
+
+#### Leapp Quick list
+Quick list is the component in Leapp that helps you manage all your sessions
+together. You'll probably pass most of your time here so this is a quick 
+list tutorial on how it works!
+
+- [Manage Leapp Quick List](https://github.com/Noovolari/leapp/wiki/quick-list)
