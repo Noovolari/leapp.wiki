@@ -28,6 +28,6 @@ Select "**Federated**" as the Access Strategy.
 - **Role**: Write the name of the role you want to assume inside your Federated Account.
 - **IdpARN**: Is the Idp ARN you can recover by going into your AWS Account → IAM service → Identity Providers → Select your GSUITE federation → copy the ARN value as shown in the screenshot:
 
-    ![CREATE FEDERATYED ACCOUNT 6](images/CREATE_FEDERATED_3.png)
+    ![CREATE FEDERATED ACCOUNT 6](images/CREATE_FEDERATED_3.png)
 
 Finally press **Save**.
