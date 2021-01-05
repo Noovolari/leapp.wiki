@@ -64,5 +64,8 @@ and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Acc
 - [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
 
 #### Leapp Quick list
+Quick list is the component in Leapp that helps you manage all your sessions
+together. You'll probably pass most of your time here so this is a quick 
+list tutorial on how it works!
 
 - [Manage Leapp Quick List](https://github.com/Noovolari/leapp/wiki/quick-list)
