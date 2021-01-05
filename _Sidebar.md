@@ -6,6 +6,7 @@
 - [Readme](https://github.com/Noovolari/leapp)
 
 ### Tutorials
+  * [First Access](https://github.com/Noovolari/leapp/wiki/first-access)
   * [AWS Plain Access](https://github.com/Noovolari/leapp/wiki/aws-plain-access)
   * [AWS Federated Access](#aws-federated-access)
   * [AWS SSO](#aws-sso)
