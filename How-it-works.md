@@ -3,6 +3,7 @@ What to know how Leapp works behind the scenes?
 Here you can find the technical documentation.
 
 ### How it works
+  * [Vault Strategy](https://github.com/Noovolari/leapp/wiki/vault-strategy)
   * [AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works)
     + [Why Using AWS SSO with Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#why-using-aws-sso-with-leapp)
     + [How Leapp integrates with AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#how-leapp-integrates-with-aws-sso-under-the-hood)
