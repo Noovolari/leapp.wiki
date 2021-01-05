@@ -1,1 +1,1 @@
-[Readme](https://github.com/Noovolari/leapp) / [Tutorials](https://github.com/Noovolari/leapp/wiki/tutorials) / [Security](https://github.com/Noovolari/leapp/wiki/security) / [How it works](https://github.com/Noovolari/leapp/wiki/security)
+[Readme](https://github.com/Noovolari/leapp) / [Tutorials](https://github.com/Noovolari/leapp/wiki/tutorials) / [Security](https://github.com/Noovolari/leapp/wiki/security) / [How it works](https://github.com/Noovolari/leapp/wiki/security) Copyright © 2020 Leapp Project.
