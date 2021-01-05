@@ -8,7 +8,7 @@ Other tutorials are grouped by Access Strategy.
 
 #### AWS Plain Access
 
-![Plain Access Schema](../images/AWS_PLAIN_ACCESS_SCHEMA.png)
+![Plain Access Schema](https://github.com/Noovolari/leapp/wiki/images/AWS_PLAIN_ACCESS_SCHEMA.png)
 
 *Plain Access Schema*
 
@@ -16,7 +16,7 @@ Other tutorials are grouped by Access Strategy.
 
 #### AWS Federated Access
 
-![Federated Access Schema](../images/AWS_FEDERATED_ACCESS_SCHEMA.png)
+![Federated Access Schema](https://github.com/Noovolari/leapp/wiki/images/AWS_FEDERATED_ACCESS_SCHEMA.png)
 
 *Federated Access Schema*
 
@@ -29,11 +29,11 @@ Other tutorials are grouped by Access Strategy.
 
 #### AWS Truster Access
 
-![Truster Access Schema Through Plain](../images/AWS_TRUSTER_THROUGH_PLAIN_ACCESS_SCHEMA.png)
+![Truster Access Schema Through Plain](https://github.com/Noovolari/leapp/wiki/images/AWS_TRUSTER_THROUGH_PLAIN_ACCESS_SCHEMA.png)
 
 *Truster Access Schema through Plain*
 
-![Truster Access Schema Through Federated](../images/AWS_TRUSTER_THROUGH_FEDERATED_ACCESS_SCHEMA.png)
+![Truster Access Schema Through Federated](https://github.com/Noovolari/leapp/wiki/images/AWS_TRUSTER_THROUGH_FEDERATED_ACCESS_SCHEMA.png)
 
 *Truster Access Schema through Federated*
 
@@ -44,7 +44,7 @@ and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Acc
 
 #### Azure Access
 
-![Azure Access Schema](../images/AZURE_FEDERATED_ACCESS_SCHEMA.png)
+![Azure Access Schema](https://github.com/Noovolari/leapp/wiki/images/AZURE_FEDERATED_ACCESS_SCHEMA.png)
 
 *Azure Access Schema*
 
