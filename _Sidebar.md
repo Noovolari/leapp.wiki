@@ -3,6 +3,7 @@
 ## Table of Contents
 
 ### Home
+- [Homepage](https://github.com/Noovolari/leapp/wiki)
 - [Readme](https://github.com/Noovolari/leapp)
 
 ### Tutorials
