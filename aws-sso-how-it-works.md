@@ -256,4 +256,7 @@ We've tried several additional query parameters (`session_duration`, `duration_
   <br>A: Yes you can, you can copy the role arn and the account number from the contextual menu.
       
 - **Q: Can I use MFA with Leapp and AWS SSO?**
-  <br>A: Yes, if your administrator has configured MFA for your AWS SSO account you'll be prompted for the code during authentication process.       
+  <br>A: Yes, if your administrator has configured MFA for your AWS SSO account you'll be prompted for the code during authentication process.  
+
+- **Q: I've installed Leapp, before I was using AWS SSO with CLI v2. It says my credentials are expired, what can I do?**
+  <br>A: Clear **cli/** folder, clear **sso/** inside **~/.aws**. Also, be sure to clean **~/.aws/config** because it will probably contains data from your previous setup.       
