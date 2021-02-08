@@ -12,7 +12,7 @@ Then in the page select "AWS" for cloud provider and then "Truster" for strategy
 
 <img width="406" alt="Screenshot 2021-02-08 at 15 20 53" src="https://user-images.githubusercontent.com/9497292/107232215-7091cb00-6a21-11eb-8e19-bdb41e421178.png">
 
-Here you can add an **Alias**, the **Account Number** of the account you want to assume. The **Default Region** for this session (which can also be changed later).
+Here you can add an **Alias**, the **Account Number** of the account you want to assume. The **Default Region** for this session (which can also be [changed](https://github.com/Noovolari/leapp/wiki/Change-Session-Region-Location) later).
 
 You also need to select the **AWS SSO account you want to use as Federated** and the role which allows to do **assume role** on this truster account. Then finalize the insertion by pressing "Save".
 
