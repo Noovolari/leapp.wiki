@@ -1,5 +1,5 @@
-Leapp allows to create a Truster account by federating to an AWS SSO account, the same way you would do with a Federated or a Plain Account.
-To do so these are the requirements:
+Leapp allows to create a Truster account by federating to an AWS SSO account the same way you would do with a Federated or a Plain Account.
+To do so, these are the requirements:
 
 - Have access to an account with role capable of doing **assume role**
 - Have your accounts already synchronized with AWS SSO
