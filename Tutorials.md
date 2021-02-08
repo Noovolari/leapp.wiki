@@ -52,7 +52,7 @@ because of incompatibilities with any of your daily tools or/and libraries, Leap
 and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Access** Strategy.
 - [Create Trust Relationship between Federated Role/Cloud User and Truster Role](https://github.com/Noovolari/leapp/wiki/create-trust-relationship)
 - [Create a Truster Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-truster-strategy-with-leapp)
-
+- [AWS Trustee via AWS Single Sign On](https://github.com/Noovolari/leapp/wiki/AWS-Trustee-via-AWS-Single-Sign-On)
 #### Azure Access
 
 ![Azure Access Schema](https://github.com/Noovolari/leapp/wiki/images/AZURE_FEDERATED_ACCESS_SCHEMA.png)
