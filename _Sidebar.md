@@ -19,6 +19,7 @@
   * AWS Truster Access
     + [Create trust relationship](https://github.com/Noovolari/leapp/wiki/create-trust-relationship)
     + [Create a Truster Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-truster-strategy-with-leapp)
+    + [AWS Trustee via AWS Single Sign On]()
   * Azure Access
     + [Azure G Suite Federation](https://github.com/Noovolari/leapp/wiki/azure-gsuite-federation)
     + [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
@@ -31,6 +32,9 @@
 
 ### How it works
   * [Vault Strategy](https://github.com/Noovolari/leapp/wiki/vault-strategy)
+  * [Session Options](https://github.com/Noovolari/leapp/wiki/session-options)
+    + [Change Default Region/Location]()
+    + [Change Session Region/Location]()
   * [AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works)
     + [Why Using AWS SSO with Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#why-using-aws-sso-with-leapp)
     + [How Leapp integrates with AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#how-leapp-integrates-with-aws-sso-under-the-hood)
