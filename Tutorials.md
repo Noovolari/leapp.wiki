@@ -39,6 +39,13 @@ because of incompatibilities with any of your daily tools or/and libraries, Leap
 - [AWS SSO Setup in Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso)
 
 #### AWS Truster Access
+Supported Trusted Strategies:
+- **Truster from AWS Federated Account** - :white_check_mark:
+- **Truster from AWS Plain Account** - :white_check_mark:
+- **Truster from AWS SSO Account** - :white_check_mark:
+
+If you want to learn more about *truster accounts* and to understand why they can be useful, please have a look [here](https://medium.com/leapp-cloud/aws-sso-vs-cross-account-role-based-iam-access-why-and-how-to-use-roles-2521517d28e1).
+**Access Schemas and tutorials**
 
 ![Truster Access Schema Through Plain](https://github.com/Noovolari/leapp/wiki/images/AWS_TRUSTER_THROUGH_PLAIN_ACCESS_SCHEMA.png)
 
@@ -47,6 +54,7 @@ because of incompatibilities with any of your daily tools or/and libraries, Leap
 ![Truster Access Schema Through Federated](https://github.com/Noovolari/leapp/wiki/images/AWS_TRUSTER_THROUGH_FEDERATED_ACCESS_SCHEMA.png)
 
 *Truster Access Schema through Federated*
+
 
 - Follow the **Federation between G Suite and AWS**, **Enable role federated access**, 
 and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Access** Strategy.
