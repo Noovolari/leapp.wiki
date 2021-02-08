@@ -6,4 +6,4 @@ And by selecting "Change Region/Location" (depending on the type of Session). He
 
 <img width="406" alt="Screenshot 2021-02-08 at 15 51 15" src="https://user-images.githubusercontent.com/9497292/107235995-8c976b80-6a25-11eb-9795-724fbe18c1b3.png">
 
-*Note: if the session is active, the actual credentials will be replaced by new ones that reflect the newly selected region*.
+*Note: if the session is active, the actual credentials will be [rotated](https://github.com/Noovolari/leapp/wiki/rotating-credentials) by new ones that reflect the newly selected region*.
