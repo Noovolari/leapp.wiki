@@ -1,5 +1,3 @@
-When dealing with multiple accounts or when you need to do multiple calls in different regions for a particular API, you need to be able to switch region or location without intervening manually on a Service Provider's configuration. This is what this feature does.
-
 Both for **active** and **inactive** sessions you can access the change region modal by clicking on a session's menu button:
 
 <img width="391" alt="Screenshot 2021-02-08 at 15 47 40" src="https://user-images.githubusercontent.com/9497292/107235594-214d9980-6a25-11eb-9865-6915da05ad1a.png">
