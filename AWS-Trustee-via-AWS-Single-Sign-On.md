@@ -4,7 +4,7 @@ To do so, these are the requirements:
 - Have access to an account with role capable of doing **assume role**
 - Have your accounts already synchronized with AWS SSO
 
-To create a trusted role click on the "+" button in the top-right corner of Leapp.
+To create a trusted strategy click on the "+" button in the top-right corner of Leapp.
 
 <img width="406" alt="Screenshot 2021-02-08 at 15 20 53" src="https://user-images.githubusercontent.com/9497292/107231400-8eaafb80-6a20-11eb-9cdc-875e33154c5e.png">
 
