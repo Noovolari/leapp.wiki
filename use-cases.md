@@ -1,0 +1,67 @@
+# Supported Providers
+## Cloud Providers
+- **AWS** - :white_check_mark:
+- **AZURE** - :white_check_mark:
+- **GCP** - :soon:
+## Identity Providers
+- **G Suite to AWS** - :white_check_mark:
+- **Okta to AWS** - :white_check_mark:
+- **OneLogin to AWS** - :white_check_mark:
+- **G Suite to Azure** - :white_check_mark:
+- **AZURE AD to Azure** - :white_check_mark:
+- **AZURE AD to AWS** - :soon:
+- **AWS Single Sign-On** - :white_check_mark:
+
+
+# Use Cases
+Our use cases are hereby presented to give you a hint on how Leapp can be of help to depend on the type of setup 
+you have in your company and what kind of credentials you need to get.
+
+## AWS Plain Access
+Store AWS IAM User's Access Keys in your System Vault through Leapp. 
+Leapp automatically manages **Access Key ID** and **Secret Access Key** in your AWS credentials, 
+generating temporary credentials for them.
+
+**No credentials** are stored in Leapp. 
+
+Please see [Vault strategy](https://www.github.com/Noovolari/leapp/wiki/vault-strategy) for more information.
+
+![Plain Access Use-case](.github/images/plain-gif.gif)
+
+See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
+
+*Note: it's possible to assign an MFA device to a plain session. Please see [MFA section](https://github.com/Noovolari/leapp/wiki/mfa) for more details.*
+
+## AWS Federated Access
+Federation is established between **G Suite**, **Okta**, **OneLogin** and **AWS**. No more AWS credentials 
+management is needed. Leapp allows you to get to cloud resources with company email and password.
+
+![Federated Access Use-case](https://github.com/Noovolari/leapp/wiki/images/images/federated-gif.gif)
+
+See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
+
+## AWS Single Sign-On
+Access to your AWS Accounts through Leapp and let the App manage all the available session to generate Temporary Access and Secret keys.
+![AWS SSO video](.github/images/AWS_SSO.gif)
+
+See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
+
+## AWS Truster Access
+Access to an Aws Account Role via another AWS Account role or an IAM user, thanks to a cross-account role available via [STS](https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html).
+In this access strategy a **Truster Role** or a **Plain User** is assumed by a **federated role**.
+
+![Truster Access Use-case](https://github.com/Noovolari/leapp/wiki/images/images/truster-gif.gif)
+
+See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
+
+*Note: it's possible to apply MFA to a truster session by setting it on the plain account it relies on. Please see [MFA section](https://github.com/Noovolari/leapp/wiki/mfa) for more details.*
+
+## Azure Access
+Use Leapp to do Single Sign On with G Suite on Azure to get access to your 
+**Subscriptions**. In this use case is **mandatory** to have defined a Federation 
+between Google and Azure. Leapp manage the login process for you to have Azure CLI 
+ready to be used.
+
+![Azure Access Use-case](https://github.com/Noovolari/leapp/wiki/images/images/azure-gif.gif)
+
+See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
