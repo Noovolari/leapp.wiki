@@ -6,6 +6,12 @@
 - [Homepage](https://github.com/Noovolari/leapp/wiki)
 - [Readme](https://github.com/Noovolari/leapp)
 
+### Use cases
+  * [AWS Plain Accounts](https://github.com/Noovolari/leapp/wiki/use-cases#aws-plain-access)
+  * [AWS Federated Access](https://github.com/Noovolari/leapp/wiki/use-cases#aws-federated-access)
+  * [AWS Single Sign-On](https://github.com/Noovolari/leapp/wiki/use-cases#aws-single-sign-on)
+  * [AWS Truster Access](https://github.com/Noovolari/leapp/wiki/use-cases#aws-truster-access)
+  * [Azure Access](https://github.com/Noovolari/leapp/wiki/use-cases#azure-access)
 ### Tutorials
   * [First Access](https://github.com/Noovolari/leapp/wiki/first-access)
   * [AWS Plain Access](https://github.com/Noovolari/leapp/wiki/aws-plain-access)
