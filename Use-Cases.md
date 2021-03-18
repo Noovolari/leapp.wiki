@@ -26,7 +26,7 @@ generating temporary credentials for them.
 
 Please see [Vault strategy](https://www.github.com/Noovolari/leapp/wiki/vault-strategy) for more information.
 
-![Plain Access Use-case](.github/images/plain-gif.gif)
+![Plain Access Use-case](https://github.com/Noovolari/leapp/wiki/images/plain-gif.gif)
 
 See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
 
@@ -36,13 +36,13 @@ See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
 Federation is established between **G Suite**, **Okta**, **OneLogin** and **AWS**. No more AWS credentials 
 management is needed. Leapp allows you to get to cloud resources with company email and password.
 
-![Federated Access Use-case](https://github.com/Noovolari/leapp/wiki/images/images/federated-gif.gif)
+![Federated Access Use-case](https://github.com/Noovolari/leapp/wiki/images/federated-gif.gif)
 
 See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
 
 ## AWS Single Sign-On
 Access to your AWS Accounts through Leapp and let the App manage all the available session to generate Temporary Access and Secret keys.
-![AWS SSO video](.github/images/AWS_SSO.gif)
+![AWS SSO video](https://github.com/Noovolari/leapp/wiki/images/AWS_SSO.gif)
 
 See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
 
@@ -50,7 +50,7 @@ See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
 Access to an Aws Account Role via another AWS Account role or an IAM user, thanks to a cross-account role available via [STS](https://docs.aws.amazon.com/STS/latest/APIReference/welcome.html).
 In this access strategy a **Truster Role** or a **Plain User** is assumed by a **federated role**.
 
-![Truster Access Use-case](https://github.com/Noovolari/leapp/wiki/images/images/truster-gif.gif)
+![Truster Access Use-case](https://github.com/Noovolari/leapp/wiki/images/truster-gif.gif)
 
 See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
 
@@ -62,6 +62,6 @@ Use Leapp to do Single Sign On with G Suite on Azure to get access to your
 between Google and Azure. Leapp manage the login process for you to have Azure CLI 
 ready to be used.
 
-![Azure Access Use-case](https://github.com/Noovolari/leapp/wiki/images/images/azure-gif.gif)
+![Azure Access Use-case](https://github.com/Noovolari/leapp/wiki/images/azure-gif.gif)
 
 See setup [tutorial](https://www.github.com/Noovolari/leapp/wiki/tutorials)
