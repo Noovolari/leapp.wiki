@@ -3,6 +3,7 @@
 - **AWS** - :white_check_mark:
 - **AZURE** - :white_check_mark:
 - **GCP** - :soon:
+- **Alibaba Cloud** - :soon:
 ## Identity Providers
 - **G Suite to AWS** - :white_check_mark:
 - **Okta to AWS** - :white_check_mark:
