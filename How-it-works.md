@@ -7,6 +7,7 @@ Here you can find the technical documentation.
   * [Session Options](https://github.com/Noovolari/leapp/wiki/Session-Options)
     + [Change Default Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Default-Region-Location)
     + [Change Session Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Session-Region-Location)
+    + [Change Named Profile](https://github.com/Noovolari/leapp/wiki/Change-Named-Profile)
   * [AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works)
     + [Why Using AWS SSO with Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#why-using-aws-sso-with-leapp)
     + [How Leapp integrates with AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#how-leapp-integrates-with-aws-sso-under-the-hood)
