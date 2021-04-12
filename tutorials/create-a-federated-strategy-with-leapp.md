@@ -8,17 +8,17 @@ If this is your first time accessing Leapp please follow this guide: [First setu
 
 You'll be presented with the **Provider Selection** screen:
 
-![CREATE FEDERATED ACCOUNT 2](images/FIRST_SETUP_1.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 23 00" src="https://user-images.githubusercontent.com/9497292/114393749-ac205100-9b9a-11eb-94a2-726377d6023b.png">
 
 2) Choose "**AWS**" as a Cloud Provider, than you'll be presented with the **Access Strategy** selection screen:
 
-![CREATE_FEDERATED_ACCOUNT_3](images/CREATE_GENERIC_2.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 23 15" src="https://user-images.githubusercontent.com/9497292/114393732-a7f43380-9b9a-11eb-9429-7aec7cc600b7.png">
 
 Select "**Federated**" as the Access Strategy.
 
 3) As the last screen you'll be presented with the actual account creation screen:
 
-![CREATE_FEDERATED_ACCOUNT_4](images/CREATE_FEDERATED_ACCOUNT_2.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 47 28" src="https://user-images.githubusercontent.com/9497292/114396603-07077780-9b9e-11eb-9d22-590d5236a208.png">
 
 - **Account Alias:** choose a unique name suitable to recognize the Access Strategy.
 - **Account Number**: Grab the account number from your aws account (Go to IAM service and check for the bottom-left screen).
