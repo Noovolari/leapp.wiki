@@ -28,7 +28,7 @@ Select "**Truster**" as the Access Strategy.
 <img width="512" alt="Screenshot 2021-04-12 at 14 15 32" src="https://user-images.githubusercontent.com/9497292/114393297-269ca100-9b9a-11eb-8720-2158fbf52412.png">
 
 - **Role**: Write the name of the role you want to assume inside your Starting Account.
-- **Starting Account**: select one of your previously created Starting Account. This will enable a Role to be chosen for the Starting Role as well. If you're coming from a Plain Account, the role is not needed and Leapp will generate a placeholder for it here.
+- **Starting Account**: select one of your previously created Starting Account (Federated, Plain, SSO). This will enable a Role to be chosen for the Starting Role as well. If you're coming from a Plain Account, the role is not needed and Leapp will generate a placeholder for it here.
 - **Starting Role**: verify that the starting role set by Leapp is the one you expect to be used for **assume role**.
 
      
