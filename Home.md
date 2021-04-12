@@ -6,7 +6,7 @@ Leapp is your everyday companion to access your cloud; designed to work with Clo
 
 | Readme                 | Use Cases      | Tutorials      | Security      | How it works      |
 | ---------------------- | -------------- | -------------- | ------------- | ----------------- |
-| <img src="https://github.com/Noovolari/leapp/wiki/images/wiki-readme.png" height="96" /> |<img src="https://github.com/Noovolari/leapp/wiki/images/works-readme.png" height="96" /> | <img src="https://github.com/Noovolari/leapp/wiki/images/tutorial-readme.png" height="96" /> | <img src="https://github.com/Noovolari/leapp/wiki/images/security-readme.png" height="96" /> | <img src="https://github.com/Noovolari/leapp/wiki/images/works-readme.png" height="96" /> | 
+| <img src="https://github.com/Noovolari/leapp/wiki/images/wiki-readme.png" height="96" width="96" /> |<img src="https://github.com/Noovolari/leapp/wiki/images/works-readme.png" height="96" /> | <img src="https://github.com/Noovolari/leapp/wiki/images/tutorial-readme.png" height="96" /> | <img src="https://github.com/Noovolari/leapp/wiki/images/security-readme.png" height="96" /> | <img src="https://github.com/Noovolari/leapp/wiki/images/works-readme.png" height="96" /> | 
 | [Readme](https://github.com/Noovolari/leapp) | [Use Cases](https://github.com/Noovolari/leapp/wiki/use-cases) | [Tutorials](https://github.com/Noovolari/leapp/wiki/tutorials) | [Security](https://github.com/Noovolari/leapp/wiki/security) | [How it works](https://github.com/Noovolari/leapp/wiki/how-it-works) |
 | Return to main page | All the available use-cases covered by Leapp | Check out our curated list of tutorials for each use case covered by Leapp | What it means security for Leapp | How does Leapp works behind the scenes |
 
