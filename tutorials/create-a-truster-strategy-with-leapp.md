@@ -10,11 +10,11 @@ If this is your first time accessing Leapp please follow this guide[link a first
 
 You'll be presented with the **Provider Selection** screen:
 
-![](images/FIRST_SETUP_1.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 23 00" src="https://user-images.githubusercontent.com/9497292/114393749-ac205100-9b9a-11eb-94a2-726377d6023b.png">
 
 2) Choose "**AWS**" as a Cloud Provider, then you'll be presented with the **Access Strategy** selection screen:
 
-![](images/CREATE_GENERIC_2.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 23 15" src="https://user-images.githubusercontent.com/9497292/114393732-a7f43380-9b9a-11eb-9429-7aec7cc600b7.png">
 
 Select "**Truster**" as the Access Strategy.
 
