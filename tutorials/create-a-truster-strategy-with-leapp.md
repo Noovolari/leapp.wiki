@@ -1,3 +1,5 @@
+## NOTE: to create a truster account you either need a Federated, Plain or SSO account first.
+
 # How to create a Truster Account from a Federated Account for AWS with Leapp
 
 If this is your first time accessing Leapp please follow this guide[link a first access guide].
@@ -10,7 +12,7 @@ You'll be presented with the **Provider Selection** screen:
 
 ![](images/FIRST_SETUP_1.png)
 
-2) Choose "**AWS**" as a Cloud Provider, than you'll be presented with the **Access Strategy** selection screen:
+2) Choose "**AWS**" as a Cloud Provider, then you'll be presented with the **Access Strategy** selection screen:
 
 ![](images/CREATE_GENERIC_2.png)
 
@@ -21,14 +23,13 @@ Select "**Truster**" as the Access Strategy.
 ![](images/CREATE_TRUSTER_1.png)
 
 - **Account Alias:** choose a unique name suitable to recognize the Access Strategy.
-- **Account Number**: Grab the account number from your aws account (Go to IAM service and check for the bottom-left screen).
+- **Account Number**: Grab the account number from your AWS account (Go to IAM service and check for the bottom-left screen).
 
-    ![](images/CREATE_GENERAL_3.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 15 32" src="https://user-images.githubusercontent.com/9497292/114393297-269ca100-9b9a-11eb-8720-2158fbf52412.png">
 
-- **Role**: Write the name of the role you want to assume inside your Federated Account.
-- **Federated Account**: select one of your previous created Federated Account. This will enable a Federated Role to be chosen for the Federated Role as well.
-
-    **Federated Role**: verify that the federated role set by Leapp is the one you expect to be used for **assume role**.
+- **Role**: Write the name of the role you want to assume inside your Starting Account.
+- **Starting Account**: select one of your previously created Starting Account. This will enable a Role to be chosen for the Starting Role as well. If you're coming from a Plain Account, the role is not needed and Leapp will generate a placeholder for it here.
+- **Starting Role**: verify that the starting role set by Leapp is the one you expect to be used for **assume role**.
 
      
 
