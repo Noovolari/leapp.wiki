@@ -11,5 +11,6 @@ Here you can find the technical documentation.
   * [AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works)
     + [Why Using AWS SSO with Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#why-using-aws-sso-with-leapp)
     + [How Leapp integrates with AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#how-leapp-integrates-with-aws-sso-under-the-hood)
+  * [Named Profile](https://github.com/Noovolari/leapp/wiki/AWS-Named-Profiles)
     + [FAQ](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#faq)
   * [Integrations](https://github.com/Noovolari/leapp/wiki/integrations)  
