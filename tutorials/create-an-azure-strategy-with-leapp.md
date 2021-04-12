@@ -1,7 +1,3 @@
-# If this is your first time accessing Leapp please follow this [guide](https://github.com/Noovolari/leapp/wiki/first-access).
-
-# How to create a Federated Account for AWS with Leapp
-
 If this is your first time accessing Leapp please follow this guide: [First setup](FIRST_SETUP.md).
 
 1) From your quick list click on the "+" button located on the top-right corner of the app
