@@ -20,7 +20,7 @@ Select "**Truster**" as the Access Strategy.
 
 3) As the last screen you'll be presented with the actual account creation screen:
 
-![](images/CREATE_TRUSTER_1.png)
+<img width="512" alt="Screenshot 2021-04-12 at 14 15 32" src="https://user-images.githubusercontent.com/9497292/114393297-269ca100-9b9a-11eb-8720-2158fbf52412.png">
 
 - **Account Alias:** choose a unique name suitable to recognize the Access Strategy.
 - **Account Number**: Grab the account number from your AWS account (Go to IAM service and check for the bottom-left screen).
