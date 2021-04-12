@@ -4,6 +4,7 @@ Here you can find the technical documentation.
 
 ### How it works
   * [Vault Strategy](https://github.com/Noovolari/leapp/wiki/vault-strategy)
+  * [Session](https://github.com/Noovolari/leapp/wiki/Session)
   * [Session Options](https://github.com/Noovolari/leapp/wiki/Session-Options)
     + [Change Default Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Default-Region-Location)
     + [Change Session Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Session-Region-Location)
