@@ -1,6 +1,6 @@
 ![logo](https://github.com/Noovolari/leapp/blob/master/.github/images/README-1.png)
 
-Leapp is your everyday companion to access your cloud; designed to work with Cloud Providers APIs, CLIs, and SDKs. It's a software that securely stores your access information and generates temporary credential sets to access your cloud ecosystem from your local machine.
+Leapp is your everyday companion to access your cloud; designed to work with Cloud Providers APIs, CLIs, and SDKs. It's software that securely stores your access information and generates temporary credential sets to access your cloud ecosystem from your local machine.
 
 ## Quick Navigation
 
@@ -12,5 +12,5 @@ Leapp is your everyday companion to access your cloud; designed to work with Clo
 
 ## Questions or need help?
 
-Feel free to contact us via our [Discord](https://discord.gg/wHh2kyK) channel or make a new [Issue](https://github.com/Noovolari/leapp/issues) via dedicated panel.
+Feel free to contact us via our [Slack](https://noovolari.slack.com) channel or make a new [Issue](https://github.com/Noovolari/leapp/issues) via the dedicated panel.
 
