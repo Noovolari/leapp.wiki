@@ -29,6 +29,6 @@ Select "**Plain**" as the Access Strategy.
 
     ![](images/CREATE_PLAIN_2.png)
 
-Here you can also set a new MFA device by clicking on "manage" in the AWS console. **IF** an MFA **arn** is inserted in the form field, then Leapp will ask for MFA token before trying to generate temporary credentials. Please also refer to this section about [limits](https://github.com/Noovolari/leapp/wiki/Limited-role-permissions-for-AWS-plain-account) in the plain account.  
+Here you can also set a new MFA device by clicking on "Manage" in the AWS console at the voice *Assigned MFA device*. **IF** an MFA **arn** is inserted in the form field, then Leapp will ask for MFA token before trying to generate temporary credentials. Please also refer to this section about [limits](https://github.com/Noovolari/leapp/wiki/Limited-role-permissions-for-AWS-plain-account) in the plain account.  
 
 Finally press **Save**.
