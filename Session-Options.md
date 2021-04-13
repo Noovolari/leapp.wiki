@@ -1,3 +1,3 @@
 - [Change Default Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Default-Region-Location)
 - [Change Session Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Session-Region-Location)
-- [change Named Profile](https://github.com/Noovolari/leapp/wiki/Change-Named-Profile)
+- [Change Named Profile](https://github.com/Noovolari/leapp/wiki/Change-Named-Profile)
