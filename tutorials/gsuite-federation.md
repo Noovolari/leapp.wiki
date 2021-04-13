@@ -36,10 +36,15 @@ In order to set up a SAML-Based Single Sign-On, we first need to create a custom
 ### b. Add a new SAML application
 ![table1](images/G_SUITE_FEDERATION_SETUP-7.png)
 
-### [Step 1 of 5] Select Amazon Web Services template**
+### Select Amazon Web Services template
 
-Click on the “plus” icon in the bottom-right corner and then select the preconfigured template for AWS.
-![table1](images/G_SUITE_FEDERATION_SETUP-8.png)
+Click on the “Add apps” selector in the menu bar, then "Search app" like in figure:
+
+<img width="958" alt="Screenshot 2021-04-13 at 11 27 27" src="https://user-images.githubusercontent.com/9497292/114530726-80a96f00-9c4b-11eb-859d-836632ee3ffa.png">
+
+Then Search for "Amazon Web Services", wait for search to complete then select the one in figure, being careful to check that is a "Web SAML":
+
+<img width="1630" alt="Screenshot 2021-04-13 at 11 14 17" src="https://user-images.githubusercontent.com/9497292/114530775-8ef78b00-9c4b-11eb-922d-b79e3e283968.png">
 
 ### [Step 2 of 5] Save the IDP Metadata file
 The IDP Metadata is a .xml file containing configuration parameters and the X509 certificate. It enables the trust relationship between Identity and Service Provider. Save it; we will use it in a later step.
