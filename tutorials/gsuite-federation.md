@@ -53,13 +53,12 @@ The IDP Metadata is a .xml file containing configuration parameters and the X509
 
 <img width="1037" alt="Screenshot 2021-04-13 at 11 32 30" src="https://user-images.githubusercontent.com/9497292/114531557-4b515100-9c4c-11eb-8712-c644a5524dd4.png">
 
+### Choose the Service Provider’s details id
+Under **Service Provider Details**, select **EMAIL** choosing from the **Name ID Format** drop-down like in figure, leave the rest as it is.
 
+<img width="1033" alt="Screenshot 2021-04-13 at 11 36 33" src="https://user-images.githubusercontent.com/9497292/114531845-8c496580-9c4c-11eb-9191-7cd5969c1d7f.png">
 
-### [Step 4 of 5] Choose the Service Provider’s details id
-Under **Service Provider Details**, select **EMAIL** choosing from the **Name ID Format** drop-down.
-![table1](images/G_SUITE_FEDERATION_SETUP-10.png)
-
-### [Step 5 of 5] Add the attribute Mapping
+### Add the attribute Mapping
 The attributes previously created at **[Step 2 of 5]** are associated and mapped to the **SAML assertion**. Add a new mapping:
 
 - [https://aws.amazon.com/SAML/Attributes/RoleSessionName](https://aws.amazon.com/SAML/Attributes/RoleSessionName) -> Basic Information -> Primary Email
