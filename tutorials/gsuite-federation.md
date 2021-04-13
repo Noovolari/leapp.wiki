@@ -46,13 +46,14 @@ Then Search for "Amazon Web Services", wait for search to complete then select t
 
 <img width="1630" alt="Screenshot 2021-04-13 at 11 14 17" src="https://user-images.githubusercontent.com/9497292/114530775-8ef78b00-9c4b-11eb-922d-b79e3e283968.png">
 
-### [Step 2 of 5] Save the IDP Metadata file
+### Save the IDP Metadata file
 The IDP Metadata is a .xml file containing configuration parameters and the X509 certificate. It enables the trust relationship between Identity and Service Provider. Save it; we will use it in a later step.
-> :warning: **The metadata file must be kept secret and securely stored **: the security of the solution relies on its secrecy.
-![table1](images/G_SUITE_FEDERATION_SETUP-9.png)
 
-### [Step 3 of 5] Skip it
-Nothing useful here, let's proceed.
+> :warning: **The metadata file must be kept secret and securely stored **: the security of the solution relies on its secrecy.
+
+<img width="1037" alt="Screenshot 2021-04-13 at 11 32 30" src="https://user-images.githubusercontent.com/9497292/114531557-4b515100-9c4c-11eb-8712-c644a5524dd4.png">
+
+
 
 ### [Step 4 of 5] Choose the Service Provider’s details id
 Under **Service Provider Details**, select **EMAIL** choosing from the **Name ID Format** drop-down.
