@@ -59,11 +59,17 @@ Under **Service Provider Details**, select **EMAIL** choosing from the **Name ID
 <img width="1033" alt="Screenshot 2021-04-13 at 11 36 33" src="https://user-images.githubusercontent.com/9497292/114531845-8c496580-9c4c-11eb-9191-7cd5969c1d7f.png">
 
 ### Add the attribute Mapping
-The attributes previously created at **[Step 2 of 5]** are associated and mapped to the **SAML assertion**. Add a new mapping:
+The attributes previously created are associated and mapped to the **SAML assertion**. The first 2 are predefined by Google, set the following mapping with the help of the figure:
 
 - [https://aws.amazon.com/SAML/Attributes/RoleSessionName](https://aws.amazon.com/SAML/Attributes/RoleSessionName) -> Basic Information -> Primary Email
 - [https://aws.amazon.com/SAML/Attributes/Role](https://aws.amazon.com/SAML/Attributes/Role) -> AWS_SAML -> IAM_Role
+
+Add another mapping and set it like this:
 - [https://aws.amazon.com/SAML/Attributes/SessionDuration](https://aws.amazon.com/SAML/Attributes/SessionDuration) -> AWS_SAML -> SessionDuration
+
+This is the final setup:
+
+<img width="1030" alt="Screenshot 2021-04-13 at 11 41 39" src="https://user-images.githubusercontent.com/9497292/114532911-9a4bb600-9c4d-11eb-8ec9-b7bae228dfa6.png">
 
 ## 4. Enable the SAML App
 
