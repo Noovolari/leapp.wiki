@@ -75,12 +75,17 @@ This is the final setup:
 
 ### a. Turn ON the App
 
-Go back to the **SAML app menu (from the Admin Panel, select “Apps”)** and select by clicking the menu icon, on the Amazon Web Services line.:
-- **"ON for everyone"**
-or
-- **"ON for some"**
+Go back to the **SAML app menu list (from the Admin Panel, select “Apps”) and select the Amazon Web Services line:
 
-![table1](images/G_SUITE_FEDERATION_SETUP-11.png)
+<img width="833" alt="Screenshot 2021-04-13 at 11 46 20" src="https://user-images.githubusercontent.com/9497292/114534017-d6334b00-9c4e-11eb-8d2b-85fdad77996f.png">
+
+Go to the user panel like in the figure and click on the down chevron icon:
+
+<img width="1549" alt="Screenshot 2021-04-13 at 11 47 11" src="https://user-images.githubusercontent.com/9497292/114534183-00850880-9c4f-11eb-8e51-c30a00f3c88a.png">
+
+Once in the panel click on **"ON for everyone"** and press save.
+
+<img width="1161" alt="Screenshot 2021-04-13 at 11 46 45" src="https://user-images.githubusercontent.com/9497292/114534224-0bd83400-9c4f-11eb-8644-4c7ca84c34ec.png">
 
 Now you’ve added the Amazon Web Service application to your App Google menu.
 
