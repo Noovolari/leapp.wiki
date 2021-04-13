@@ -2,16 +2,17 @@
 
 Let’s start with G Suite & AWS federation:
 
-## 1. Log in to your Google Admin Console
-![login](images/G_SUITE_FEDERATION_SETUP-1.png)
+## 1. Log in to your Google Admin Console and click on the user button as shown in figure:
+
+<img width="753" alt="Screenshot 2021-04-13 at 10 59 24" src="https://user-images.githubusercontent.com/9497292/114526633-784f3500-9c47-11eb-8fd5-148db762fcf9.png">
 
 ## 2. Create a new category of custom attributes
 
 ### a. Click *Manage Custom Attributes*
 
-In the G Suite directory browse to *Users* and select *More* from the top menu. Then select “**Manage Custom Attributes”.**
+In the G Suite directory browse, once in *Users* screen, select *More* from the top menu. Then select “**Manage Custom Attributes”.**
 
-![customattributes](images/G_SUITE_FEDERATION_SETUP-2.png)
+<img width="1511" alt="Screenshot 2021-04-13 at 10 59 03" src="https://user-images.githubusercontent.com/9497292/114526659-7c7b5280-9c47-11eb-9153-7465ceb4fbd4.png">
 
 ### b. Choose “Add Custom Attribute”
 
