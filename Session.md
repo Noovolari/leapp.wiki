@@ -13,7 +13,7 @@ export interface Session {
 ```
 *id* is a unique UUIDv4 signature that identifies the session.
 
-*profile* is the [named profile](#) for the session.
+*profile* is the [named profile](https://github.com/Noovolari/leapp/wiki/AWS-Named-Profiles) for the session.
 
 *account* is the Service Provider account for which you can generate a set of credentials.
 
