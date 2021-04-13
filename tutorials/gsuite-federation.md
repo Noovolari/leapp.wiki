@@ -10,7 +10,7 @@ Let’s start with G Suite & AWS federation:
 
 ### a. Click *Manage Custom Attributes*
 
-In the G Suite directory browse, once in *Users* screen, select *More* from the top menu. Then select “**Manage Custom Attributes”.**
+In the G Suite directory, once in *Users* screen, select *More* from the top menu. Then select “**Manage Custom Attributes”.**
 
 <img width="1511" alt="Screenshot 2021-04-13 at 10 59 03" src="https://user-images.githubusercontent.com/9497292/114526659-7c7b5280-9c47-11eb-9153-7465ceb4fbd4.png">
 
