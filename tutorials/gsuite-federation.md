@@ -22,10 +22,9 @@ In the top-right corner of the page click on “Add Custom Attribute”.
 
 ### c. Fill the Form
 
-Fill the form with values provided into table 1
+Fill the form like in the figure below:
 
-![table1](images/G_SUITE_FEDERATION_SETUP-4.png)
-![table1](images/G_SUITE_FEDERATION_SETUP-5.png)
+<img width="1120" alt="Screenshot 2021-04-13 at 11 07 40" src="https://user-images.githubusercontent.com/9497292/114527726-96696500-9c48-11eb-8f94-f9448a630d5d.png">
 
 ## 3. Create a SAML-Based application
 
