@@ -30,7 +30,7 @@ Fill the form like in the figure below:
 
 In order to set up a SAML-Based Single Sign-On, we first need to create a custom application representing AWS.
 
-### a. Browse to the "Apps" section
+### a. Return to main page and browse to the "Apps" section
 ![table1](images/G_SUITE_FEDERATION_SETUP-6.png)
 
 ### b. Add a new SAML application
