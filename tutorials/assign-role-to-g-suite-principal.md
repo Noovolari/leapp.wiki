@@ -12,6 +12,9 @@ Select the user you to want to enable SSO access to AWS and click on **User Info
 ## 3. Edit AWS SAML Information.
 In the IAM_Role field, insert the role Role ARN and IDP ARN separated with a comma and without spaces. Insert 28800 (seconds) in the SessionDuration field.
 
+<img width="1162" alt="Screenshot 2021-04-13 at 10 36 42" src="https://user-images.githubusercontent.com/9497292/114523675-c9115e80-9c44-11eb-8470-200c4055807d.png">
+
+
 ![table1](images/ASSIGN_ROLE_TO_GSUITE_PRINCIPAL-2.png)
 
 You successfully assigned a role to User.
