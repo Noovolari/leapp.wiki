@@ -2,7 +2,7 @@ Named Profiles are a way AWS uses to maintain more than one set of credentials a
 
 Named Profiles have a *default* one which is the one you get from **aws configure** command.
 
-Leapp can, from release [0.4.7](https://github.com/Noovolari/leapp/releases/tag/v0.4.7), manage more than one profile, to allow users to have multiple credentials set at the same time, this is particularly interesting as you can define a profile for your SDK code, one for accessing AWS console, one for the CLI and so on.
+Leapp can, from release [0.4.7](https://github.com/Noovolari/leapp/releases/tag/v0.4.7), manage more than one profile, to allow users to have multiple credentials set at the same time.
 
 Named Profiles are selectable directly when creating an AWS session ([Federated](https://github.com/Noovolari/leapp/wiki/use-cases#aws-federated-access), [Truster](https://github.com/Noovolari/leapp/wiki/use-cases#aws-truster-access), [Plain](https://github.com/Noovolari/leapp/wiki/use-cases#aws-plain-access)), by using the selector provided in the form.
 
@@ -14,7 +14,9 @@ It is also possible to create a new *named profile* directly from the selector *
 
 The new name is directly added to the *named profile list* and it will be possible to use it for other sessions too.
 
-## Option page
+**AWS SSO** sessions will have *default* as named profile when obtained through Login or Sync, to change the named profile associated to a session you have to use the "Change Profile" option in the session list.
+
+## Named Profile List
 
 Named profiles can be managed from the **option** page.
 
