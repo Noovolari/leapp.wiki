@@ -3,6 +3,7 @@ What to know how Leapp works behind the scenes?
 Here you can find the technical documentation.
 
 ### How it works
+  * [Updater](https://github.com/Noovolari/leapp/wiki/Leapp-Updater)
   * [Vault Strategy](https://github.com/Noovolari/leapp/wiki/vault-strategy)
   * [Session](https://github.com/Noovolari/leapp/wiki/Session)
   * [Session Options](https://github.com/Noovolari/leapp/wiki/Session-Options)
