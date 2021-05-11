@@ -38,6 +38,7 @@
   * [Limited Role Permissions for AWS Plain Accounts](https://github.com/Noovolari/leapp/wiki/Limited-role-permissions-for-AWS-plain-account)
 
 ### How it works
+  * [Updater](https://github.com/Noovolari/leapp/wiki/Leapp-Updater)
   * [Vault Strategy](https://github.com/Noovolari/leapp/wiki/vault-strategy)
   * [Session](https://github.com/Noovolari/leapp/wiki/Session)
   * [Session Options](https://github.com/Noovolari/leapp/wiki/session-options)
