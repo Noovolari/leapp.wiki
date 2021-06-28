@@ -12,5 +12,4 @@ Leapp is your everyday companion to access your cloud; designed to work with Clo
 
 ## Questions or need help?
 
-Feel free to contact us via our [Slack](https://noovolari.slack.com) channel or make a new [Issue](https://github.com/Noovolari/leapp/issues) via the dedicated panel.
-
+Feel free to contact us via our [Slack](https://join.slack.com/t/noovolari/shared_invite/zt-opn8q98k-HDZfpJ2_2U3RdTnN~u_B~Q) channel or make a new [Issue](https://github.com/Noovolari/leapp/issues) via the dedicated panel.
