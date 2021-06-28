@@ -7,6 +7,8 @@ The main goal of the Desktop App is to provide credentials to Developers only wh
 
 To do so, Leapp introduces the concept of **Session.**
 
+<br/>
+
 # Session
 
 A **Session** contains all the relevant information to make you connect to a cloud provider.
@@ -14,31 +16,46 @@ A **Session** contains all the relevant information to make you connect to a c
 To reach the goals set to Leapp, three standard actions should be implemented for each session:
 
 - **Start**
-This action makes the credentials available to the User of Leapp
+
+  This action makes the credentials available to the User of Leapp.
+
 - **Stop**
-This action removes the credentials whenever they are not needed.
+
+  This action removes the credentials whenever they are not needed.
+
 - **Rotate**
-Renewing a specific set of credentials referred to a Leapp Session
+
+  Renewing a specific set of credentials referred to a Leapp Session.
+  
+<br/>
 
 A Session contains basic information:
 
 - **ID**
-Unique ID to identify the Session
+
+  Unique ID to identify the Session
+
 - **sessionName**
 
-    A fancy name for the Session to make it recognisable to the user.
+  A fancy name for the Session to make it recognizable to the user.
 
 - **status**
-Represent the **State Management** of a single session; when the ****status ****of a session is **`ACTIVE`,** temporary credentials are available to the user.
+
+  Represent the **State Management** of a single session; when the **status** of a session is **`ACTIVE`,** temporary credentials are available to the user.
+
 - **startDateTime**
 
-    a UTC DateTime string representing the last time a specific Session has started; this is useful for rotation and sorting purposes.
+  a UTC DateTime string representing the last time a specific Session has started; this is useful for rotation and sorting purposes.
 
 - **region**
-The AWS region or Azure Location the Session is working on.
-- **type**
-Uniquely identifies two central aspects to determine the Session: **Cloud Provider** and **Access Method.**
 
+  The AWS region or Azure Location the Session is working on.
+
+- **type**
+
+  Uniquely identifies two central aspects to determine the Session: **Cloud Provider** and **Access Method.**
+
+<br/>
 
 # Access Method
 
@@ -47,18 +64,23 @@ Uniquely identifies two central aspects to determine the Session: **Cloud Provi
 The naming convention we are using is `cloudProvider-accessMethod`.
 
 - the **Cloud Provider** on which you are connecting (i.e., AWS, Azure, GCP...)
-- the **Access method** used to generate credentials (i.e., AWS IAM User, Azure Tenant, AWS IAM Role...)
+- the **Access Method** used to generate credentials (i.e., AWS IAM User, Azure Tenant, AWS IAM Role...)
+
+<br/>
 
 The process of setting up Leapp Sessions is managed either **manually**, for each access method, or through **integrations** with third-party tools.
 
 Leapp stores all the Sessions available to the users locally, inside a configuration file called **Workspace.**
 
+<br/>
 
 # Workspace
 
 This model represents the configuration that will be serialized and persisted into the *`.Leapp/Leapp-lock.json`* file. 
 
 This file is encrypted using **AES-256 encryption algorithm** and the **machine id** as **encryption key**.
+
+<br/>
 
 This model contains the fields described below.
 
@@ -82,13 +104,20 @@ This model contains the fields described below.
 
     The list of profiles - characterized by an *id* and a *name* - that can be associated with Sessions. 
 
+<br/>
 
 # Integrations
 
 Session integration is referred to as a process of bringing data coming from different sources to Leapp.
 
+<br/>
+
 Tools like AWS Single Sign-On, OneLogin Multi-Account AWS Access, Okta AWS Multi-Account, and Hashicorp Vault, grants the developers a list of all the available Cloud environment they can access.
 
+<br/>
+
 An integration can map an available Cloud environment they can access, to a **Leapp Session** and automatically add it in-app.
+
+<br/>
 
 Each integration is linked to a specific **Access Method** to generate credentials for a specific Cloud Provider from the information inside a **Session.**
