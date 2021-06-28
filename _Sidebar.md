@@ -6,7 +6,7 @@
 - [Homepage](https://github.com/Noovolari/leapp/wiki)
 - [Readme](https://github.com/Noovolari/leapp)
 
-### Specs
+### Specs
 - [Project Specs](https://github.com/Noovolari/leapp/wiki/specs)
 
 ### Use Cases
@@ -47,4 +47,4 @@
        - [Why Using AWS SSO with Leapp](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#why-using-aws-sso-with-leapp)
        - [How Leapp integrates with AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#how-leapp-integrates-with-aws-sso-under-the-hood)
        - [FAQ](https://github.com/Noovolari/leapp/wiki/aws-sso-how-it-works#faq)
-  * [Integrations](https://github.com/Noovolari/leapp/wiki/integrations)    
+    + [Integrations](https://github.com/Noovolari/leapp/wiki/integrations)    
