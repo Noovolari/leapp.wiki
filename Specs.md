@@ -83,7 +83,7 @@ This model contains the fields described below.
     The list of profiles - characterized by an *id* and a *name* - that can be associated with Sessions. 
 
 
-## Integrations
+# Integrations
 
 Session integration is referred to as a process of bringing data coming from different sources to Leapp.
 
