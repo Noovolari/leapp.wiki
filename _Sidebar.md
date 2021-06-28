@@ -7,7 +7,7 @@
 - [Readme](https://github.com/Noovolari/leapp)
 
 ### Specs
-- [Project Specs](https://github.com/Noovolari/leapp/wiki/specs)
+- [Project Specs](https://github.com/Noovolari/leapp/wiki/Specs)
 
 ### Use Cases
   * [AWS IAM User Access](https://github.com/Noovolari/leapp/wiki/use-cases#aws-plain-access)
