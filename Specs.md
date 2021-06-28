@@ -1,4 +1,3 @@
-# Specs
 
 Leapp grants to the users the generation of **temporary credentials** only for accessing the Cloud programmatically.
 
@@ -8,7 +7,7 @@ The main goal of the Desktop App is to provide credentials to Developers only wh
 
 To do so, Leapp introduces the concept of **Session.**
 
-### Session
+# Session
 
 A **Session** contains all the relevant information to make you connect to a cloud provider.
 
@@ -40,7 +39,8 @@ The AWS region or Azure Location the Session is working on.
 - **type**
 Uniquely identifies two central aspects to determine the Session: **Cloud Provider** and **Access Method.**
 
-### Access Method
+
+# Access Method
 
 **Type** identifies two central aspects to determine the Session: **Cloud Provider** and **Access Method.**
 
@@ -53,7 +53,8 @@ The process of setting up Leapp Sessions is managed either **manually**, for eac
 
 Leapp stores all the Sessions available to the users locally, inside a configuration file called **Workspace.**
 
-### Workspace
+
+# Workspace
 
 This model represents the configuration that will be serialized and persisted into the *`.Leapp/Leapp-lock.json`* file. 
 
@@ -80,6 +81,7 @@ This model contains the fields described below.
 - **profiles**
 
     The list of profiles - characterized by an *id* and a *name* - that can be associated with Sessions. 
+
 
 ## Integrations
 
