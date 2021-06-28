@@ -6,12 +6,7 @@ Leapp is your everyday companion to access your cloud; designed to work with Clo
 
 | Readme                 | Specs          | Use Cases      | Tutorials     | Project Structure |
 | ---------------------- | -------------- | -------------- | ------------- | ----------------- |
-| 
-<img src="https://github.com/Noovolari/leapp/wiki/images/wiki-readme.png" height="96" width="96" /> | 
-<img src="https://github.com/Noovolari/leapp/wiki/images/works-readme.png" height="96" /> | 
-<img src="https://github.com/Noovolari/leapp/wiki/images/tutorial-readme.png" height="96" /> | 
-<img src="https://github.com/Noovolari/leapp/wiki/images/tutorial-readme.png" height="96" /> | 
-<img src="https://github.com/Noovolari/leapp/wiki/images/works-readme.png" height="96" /> | 
+| <p align="center"><img src="https://user-images.githubusercontent.com/9497292/123657767-62f2ab80-d831-11eb-8668-68cd9c29d008.png" height="96" /></p> | <p align="center"><img src="https://user-images.githubusercontent.com/9497292/123657740-5bcb9d80-d831-11eb-96c2-a50a9b473865.png" height="96" /></p> | <p align="center"><img src="https://user-images.githubusercontent.com/9497292/123657744-5c643400-d831-11eb-9a02-5f6c0c4cf1e6.png" height="96" /></p> | <p align="center"><img src="https://user-images.githubusercontent.com/9497292/123657742-5c643400-d831-11eb-8be9-f69d76f86ea7.png" height="96" /></p> | <p align="center"><img src="https://user-images.githubusercontent.com/9497292/123657765-625a1500-d831-11eb-967f-c52b46a8908e.png" height="96" /></p> | 
 | [Readme](https://github.com/Noovolari/leapp) | [Specs](https://github.com/Noovolari/leapp/wiki/specs) | [Use Cases](https://github.com/Noovolari/leapp/wiki/use-cases) | [Tutorials](https://github.com/Noovolari/leapp/wiki/tutorials) | [Project Structure](https://github.com/Noovolari/leapp/wiki/project-structure) |
 | General Readme of Leapp, with link to other sections | Core concepts of Leapp | All the available use-cases covered by Leapp | Check out our curated list of tutorials for each use case covered by Leapp | How does Leapp works behind the scenes |
 
