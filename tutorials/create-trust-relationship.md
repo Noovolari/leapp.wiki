@@ -1,9 +1,11 @@
-# Create Trust Relationship between an AWS Federated Role and an AWS Truster Role
+# Create Trust Relationship between an AWS Federated Role and an AWS Chained Role
 
-## Create a new Truster Role in the AWS Truster Account
+## Create a new Chained Role in the AWS Truster Account
 
 ### 1. Go to the IAM console
 Go to the IAM console in your AWS Account and select Roles from the left-side column.
+
+<br/>
 
 ### 2. Create role
 Click on **Create Role** and select **Another AWS account** as the type of trusted entity; 
@@ -39,29 +41,45 @@ this value makes every IAM entity, inside the **111122223333** account, able to 
 If you want to restrict access to a specific AWS IAM Role/User in the AWS Federated Account, 
 you should specify the AWS IAM Role/User ARN as the **Principal** attribute's value.
 
+<br/>
+
 ### 3. Allow Programmatic and AWS Management Console access
 Select **Allow programmatic and AWS Management Console access** and click on **Next: Permissions** button.
+
+<br/>
 
 ### 4. Add policy
 Select the policy you want to attach to the newly created Role, e.g. *AdministratorAccess*. 
 Then, click **Next: Tags** button.
 
+<br/>
+
 ### 5. Tags definition
 Add any tag you want if you need to. Then click **Next: Review**
+
+<br/>
 
 ### 6. Name the role
 Assign a name to the Role and click **Create Role**.
 
+<br/>
+
 ## Edit an existing role
 Go to the IAM console in your AWS Account and select Roles from the left-side column.
+
+<br/>
 
 ### 1. Select the role you want to edit
 From the list of Roles, find the Role you want to edit and click on its **Role name**. 
 A summary of the role will be displayed.
 
+<br/>
+
 ### 2. Edit trust relationships
 In the Role’s summary, click on the **“Trust relationships”** tab. 
 Click on **Edit trust relationship**, and you're able to modify it.
+
+<br/>
 
 ### 3. Update Trust Policy
 Click on **“Update Trust Policy”** to save changes.
