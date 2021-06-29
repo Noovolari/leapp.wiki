@@ -1,4 +1,4 @@
-# Project structure
+
 
 To allow what is proposed in the Specs, Leapp's project is built on a set of **services** that realize the **basic functionalities**.
 
@@ -8,7 +8,7 @@ In particular, we want to focus the attention on the development of Session Serv
 
 <br/>
 
-## Session Service Pattern
+# Session Service Pattern
 
 A specific service manages the way each type of Session will handle the process of credentials generation.
 
@@ -24,7 +24,7 @@ There is a **three-level abstraction** implementation for this kind of service:
 
 <br/>
 
-## AWS example
+# AWS example
 
 Leapp manages on behalf of a user the `~./aws/credentials` file. 
 <br/>
@@ -173,7 +173,7 @@ To conclude, each **Access Method** has a specific service that **extends AwsSes
 
 <br/>
 
-## **Access Method Session Service**
+# **Access Method Session Service**
 
 An **Access Method generates credentials** **for the User access to a Cloud Provider**, for example, in AWS we have different access methods: 
 
