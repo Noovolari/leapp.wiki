@@ -26,9 +26,9 @@
     + [Assign role to G Suite Principal](https://github.com/Noovolari/leapp/wiki/assign-role-to-g-suite-principal)
     + [Create a Federated Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-federated-strategy-with-leapp)
   * [AWS SSO](https://github.com/Noovolari/leapp/wiki/aws-sso)
-  * AWS Truster Access
+  * AWS Chained Access
     + [Create trust relationship](https://github.com/Noovolari/leapp/wiki/create-trust-relationship)
-    + [Create a Truster Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-truster-strategy-with-leapp)
+    + [Create a Chained Role Access Method with Leapp](https://github.com/Noovolari/leapp/wiki/create-a-truster-strategy-with-leapp)
   * Azure Access
     + [Azure G Suite Federation](https://github.com/Noovolari/leapp/wiki/azure-gsuite-federation)
     + [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
