@@ -14,7 +14,7 @@ Federated Role that will assume the Truster Role that you're creating.
 
 ![table1](images/CREATE_TRUST_RELATIONSHIP_BETWEEN_AN_AWS_FEDERATED_ROLE_CLOUD_USER_AND_AN_AWS_TRUSTER_ROLE.png)
 
-The Trust Policy associated to the newly created AWS Truster Role should look as follows.
+The Trust Policy associated to the newly created AWS Chained Role should look as follows.
 
 ```json
 {
@@ -33,10 +33,10 @@ The Trust Policy associated to the newly created AWS Truster Role should look as
 ```
 
 In this Trust Policy **111122223333** corresponds to the AWS Federated Account's **Account ID**,
-specified in the AWS Truster Role's creation wizard. 
+specified in the AWS Chained Role's creation wizard. 
 
 As you can see, the **Principal** attribute's value is **arn:aws:iam::111122223333:root**; 
-this value makes every IAM entity, inside the **111122223333** account, able to assume the AWS Truster Role.
+this value makes every IAM entity, inside the **111122223333** account, able to assume the AWS Chained Role.
 
 If you want to restrict access to a specific AWS IAM Role/User in the AWS Federated Account, 
 you should specify the AWS IAM Role/User ARN as the **Principal** attribute's value.
