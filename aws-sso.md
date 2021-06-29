@@ -1,6 +1,8 @@
-### Setup AWS SSO for Leapp
+# Setup AWS SSO Role Access Method for Leapp
 To start using AWS SSO in Leapp you first need to retrieve two information from your AWS account: 
 the **Portal URL** and the **AWS SSO region**.
+
+<br/>
 
 - **Portal URL**: the AWS SSO user portal is a central place where users can see and access their 
   assigned AWS accounts, roles, and applications. Providing an AWS SSO user portal URL allows to 
@@ -9,6 +11,8 @@ the **Portal URL** and the **AWS SSO region**.
   
 - **AWS SSO region**: this is the region where you have configured your AWS SSO. 
   You can retrieve the region easily from AWS console or by contacting your administrator.
+
+<br/>
   
 Now you can go to your Leapp Application and add your AWS SSO configuration in two scenarios:
 
