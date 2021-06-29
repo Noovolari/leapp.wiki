@@ -20,8 +20,10 @@ Now you can go to your Leapp Application and add your AWS SSO configuration in t
 configure all of your session directly from AWS SSO. To do so press **Start** and go to the next screen.
 In the next screen select **AWS SSO** like in the picture below:
    
-   ![image](images/AWS_SSO_TUTORIAL_2.png)
-   
+<img width="515" alt="1" src="https://user-images.githubusercontent.com/9497292/123769058-2f636000-d8c9-11eb-8d2f-952a23686cc5.png">
+
+<br/>  
+ 
 In the following screen insert the **portal url** and the **region**. then press the **AWS SSO** button.
    
    ![image](images/AWS_SSO_TUTORIAL_3.png)
@@ -32,7 +34,9 @@ if everything is correct you'll be prompted with the following screen:
    
 Click on the orange button, and Leapp will connect to your AWS SSO portal retrieving all the sessions for you.
 
-![image](images/AWS_SSO_TUTORIAL_5.png) 
+<img width="514" alt="Screenshot 2021-06-29 at 10 46 54" src="https://user-images.githubusercontent.com/9497292/123767072-80725480-d8c7-11eb-8f12-b745853bcaaa.png">
+
+<br/>
 
 2) **You already have some sessions**: to add sessions from your AWS SSO portal, go to the **option menu** clicking on the **azure hamburger button** on the **top-left of Leapp header**.
 From the sidebar menù choose **integration - Identity Provider** like in the screenshot below:
@@ -49,4 +53,6 @@ if everything is correct you'll be prompted with the following screen:
    
 Click on the orange button and Leapp will connect to your AWS SSO portal retrieving all the sessions for you.
 
-![image](images/AWS_SSO_TUTORIAL_5.png)
+<img width="514" alt="Screenshot 2021-06-29 at 10 46 54" src="https://user-images.githubusercontent.com/9497292/123767072-80725480-d8c7-11eb-8f12-b745853bcaaa.png">
+
+<br/>
