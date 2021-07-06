@@ -32,7 +32,7 @@
   * Azure Access
     + [Azure G Suite Federation](https://github.com/Noovolari/leapp/wiki/azure-gsuite-federation)
     + [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
-  * [AWS SSM Ec2 Connect](https://github.com/Noovolari/leapp/wiki/AWS-SSM-EC2-Connect)
+  * [AWS SSM EC2 Connect](https://github.com/Noovolari/leapp/wiki/AWS-SSM-EC2-Connect)
   * [Quick List](https://github.com/Noovolari/leapp/wiki/quick-list)
   * [Change Default Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Default-Region-Location)
   * [Change Session Region/Location](https://github.com/Noovolari/leapp/wiki/Change-Session-Region-Location)
