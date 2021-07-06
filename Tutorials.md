@@ -71,9 +71,14 @@ and **Assign role to G Suite Principal** tutorials listed in **AWS Federated Acc
     - [Azure G Suite Federation](https://github.com/Noovolari/leapp/wiki/azure-gsuite-federation)
 - [Create an Azure Strategy with Leapp](https://github.com/Noovolari/leapp/wiki/create-an-azure-strategy-with-leapp)
 
+#### AWS SSM EC2 connect
+
+Leapp allows for easy connection to a remote instance through AWS SSM.
+
+- [AWS SSM EC2 Connect](https://github.com/Noovolari/leapp/wiki/AWS-SSM-EC2-Connect)
+
 #### Leapp Quick list
-Quick list is the component in Leapp that helps you manage all your sessions
-together. You'll probably pass most of your time here so this is a quick 
-list tutorial on how it works!
+The quick list is the component in Leapp that helps you manage all your sessions
+together. You'll probably pass most of your time here so this is a quick list tutorial on how it works!
 
 - [Manage Leapp Quick List](https://github.com/Noovolari/leapp/wiki/quick-list)
